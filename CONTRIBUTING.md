@@ -97,3 +97,21 @@ If you discover a security vulnerability, **do NOT open a public issue**. Please
 ## License
 
 By contributing to GuardEx, you agree that your contributions will be licensed under the [Apache License 2.0](LICENSE).
+
+---
+
+## Additional Resources
+
+- **Code of Conduct**: Please review the [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) before interacting with the community.
+- **Documentation**: Keep the documentation in the `docs/` directory up‑to‑date. When adding new public APIs, ensure the SDK reference docs are updated.
+- **Local Development with Docker**: For a reproducible environment, you can use the provided Docker configuration:
+  ```bash
+  docker build -t guardex-dev -f Dockerfile .
+  docker run -it --rm guardex-dev bash
+  ```
+  This image includes all development dependencies and can be used to run the test suite inside a container.
+- **Continuous Integration**: The project uses GitHub Actions (see `.github/workflows/`). Ensure your changes pass all CI checks before merging.
+
+---
+
+Thank you for your contributions! 🎉
